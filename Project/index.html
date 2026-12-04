@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X</title>
+    <!-- Title Icon  -->
+    <link rel="icon" href="https://x.com/favicon.ico">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0&icon_names=home,explore,notifications,person_add,chat,call,history,person,pending,search,select_window_2,public,image,gif_box,ballot,sentiment_satisfied,calendar_clock,location_on,flag_2,upload,bookmark,bar_chart_4_bars,favorite,autorenew,comment,share,more_horiz" />
+    <link rel="stylesheet" href="./css/output.css">
+</head>
+
+<body class="bg-black text-white">
+    <!-- YAHAN CHANGE KIYA: items-start add kiya taake sticky columns apni height ke mutabiq stick rahein -->
+    <div class="container flex items-start mx-auto ">
+        <!-- First  -->
+        <!-- YAHAN CHANGE KIYA: self-start aur h-screen add kiya taake pehla section scroll ke saath chipka rahe -->
+        <div class=" sticky top-0 self-start h-screen first w-[85%]">
+            <div class="logo invert my-4">
+
+                <svg viewBox="0 0 24 24" aria-hidden="true"
+                    class="w-8 mx-auto r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-1nao33i r-16y2uox r-lwhw9o">
+                    <g>
+                        <path
+                            d="M21.742 21.75l-7.563-11.179 7.056-8.321h-2.456l-5.691 6.714-4.54-6.714H2.359l7.29 10.776L2.25 21.75h2.456l6.035-7.118 4.818 7.118h6.191-.008zM7.739 3.818L18.81 20.182h-2.447L5.29 3.818h2.447z">
+                        </path>
+                    </g>
+                </svg>
+
+            </div>
+            <div class="sidebar flex items-end flex-col">
+                <ul class="flex flex-col text-xl space-y-2 px-10 font-bold">
+                    <li
+                        class="flex items-center hover:scale-110 transition-all duration-200 justify-start gap-3 w-fit hover:bg-neutral-900 px-2 py-2 hover:cursor-pointer  hover:rounded-full ">
+                        <span class="material-symbols-outlined text-3xl">home</span>Home
+                    </li>
+                    <li
+                        class="flex items-center hover:scale-110 transition-all duration-200 justify-start gap-3 w-fit hover:bg-neutral-900 px-2 py-2 hover:cursor-pointer hover:rounded-full ">
+                        <span class="material-symbols-outlined text-3xl">explore</span>Explore
+                    </li>
+                    <li
+                        class="flex items-center hover:scale-110 transition-all duration-200 justify-start gap-3 w-fit hover:bg-neutral-900 px-2 py-2 hover:cursor-pointer  hover:rounded-full">
+                        <span class="material-symbols-outlined text-3xl">notifications</span>Notifications
+                    </li>
+                    <li
+                        class="flex items-center hover:scale-110 transition-all duration-200 justify-start gap-3 w-fit hover:bg-neutral-900 px-2 py-2 hover:cursor-pointer  hover:rounded-full">
+                        <span class="material-symbols-outlined text-3xl">person_add</span>Follow
+                    </li>
+                    <li
+                        class="flex items-center hover:scale-110 transition-all duration-200 justify-start gap-3 w-fit hover:bg-neutral-900 px-2 py-2 hover:cursor-pointer  hover:rounded-full">
+                        <span class="material-symbols-outlined text-3xl">chat</span>Chat
+                    </li>
+                    <li
+                        class="flex items-center hover:scale-110 transition-all duration-200 justify-start gap-3 w-fit hover:bg-neutral-900 px-2 py-2 hover:cursor-pointer  hover:rounded-full">
+                        <span class="material-symbols-outlined text-3xl">call</span>Calls
+                    </li>
+                    <li
+                        class="flex items-center hover:scale-110 transition-all duration-200 justify-start gap-3 w-fit hover:bg-neutral-900 px-2 py-2 hover:cursor-pointer  hover:rounded-full">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" width="1em" height="1em"
+                            viewBox="0 0 512 512">
+                            <title>grok</title>
+                            <path
+                                d="M197.7 325.7L368 199.9c8.3-6.2 20.3-3.8 24.2 5.8c20.9 50.5 11.6 111.2-30.1 152.9c-41.6 41.7-99.6 50.8-152.5 30l-57.8 26.8c83 56.8 183.7 42.7 246.7-20.3c49.9-50 65.4-118.1 50.9-179.6l.1.1c-21-90.3 5.2-126.4 58.7-200.2c1.3-1.7 2.5-3.5 3.8-5.3l-70.4 70.5v-.2zm-35.1 30.6c-59.5-57-49.3-145.1 1.5-195.9c37.6-37.6 99.1-53 152.9-30.4l57.7-26.7c-10.4-7.5-23.7-15.6-39-21.3c-69.1-28.5-151.9-14.3-208.1 41.9c-54 54.1-71 137.3-41.9 208.3c21.8 53.1-13.9 90.6-49.9 128.5c-12.7 13.4-25.5 26.8-35.8 41.1z" />
+                        </svg>Grok
+                    </li>
+                    <li
+                        class="flex items-center hover:scale-110 transition-all duration-200 justify-start gap-3 w-fit hover:bg-neutral-900 px-2 py-2 hover:cursor-pointer  hover:rounded-full">
+                        <span class="material-symbols-outlined text-3xl">history</span>History
+                    </li>
+                    <li
+                        class="flex items-center hover:scale-110 transition-all duration-200 justify-start gap-3 w-fit hover:bg-neutral-900 px-2 py-2 hover:cursor-pointer  hover:rounded-full">
+                        <span class="material-symbols-outlined text-3xl">person</span>Profile
+                    </li>
+                    <li
+                        class="flex items-center hover:scale-110 transition-all duration-200 justify-start gap-3 w-fit hover:bg-neutral-900 px-2 py-2 hover:cursor-pointer  hover:rounded-full">
+                        <span class="material-symbols-outlined text-3xl">pending</span>More
+                    </li>
+                    <li>
+                        <div class="button hover:scale-110 transition-all duration-200  ">
+                            <button
+                                class="bg-[rgb(26,140,216)] text-center px-24 py-3 rounded-full text-xl font-bold"><span>Post</span></button>
+                        </div>
+                    </li>
+                </ul>
+                <!-- YAHAN CHANGE KIYA: userProfile ko Warriör Päkistäni template se replace kiya -->
+                <div class="userProfile w-fit px-10 mt-6">
+                    <div class="flex items-center justify-between gap-6 px-3 py-2 rounded-full hover:bg-neutral-900 transition-colors duration-200 cursor-pointer">
+                        <div class="flex items-center gap-3 rounded-full">
+                            <img src="https://pbs.twimg.com/profile_images/2126561186804051968/FzNkZ00u_x96.jpg" alt="Warriör Päkistäni"
+                                class="w-10 h-10 rounded-full object-cover">
+                            <div class="flex flex-col text-left">
+                                <span class="font-bold text-sm leading-tight text-white whitespace-nowrap">Warriör Päkistäni</span>
+                                <span class="text-xs text-zinc-500">@warriorpkistani</span>
+                            </div>
+                        </div>
+                        <span class="material-symbols-outlined"> more_horiz </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Second  -->
+        <div class="second w-full border-2 border-x-zinc-800 border-y-black ">
+            <div class="top m-2 relative border-2 border-zinc-800 bg-black flex cursor-pointer">
+                <div class="underline absolute w-11 rounded-full h-1 bg-blue-600 bottom-0 left-[19%]"></div>
+                <div
+                    class="left w-[47%] font-bold hover:scale-110 hover:rounded-lg hover:bg-zinc-800 transition-all duration-500  flex items-center justify-center p-2">
+                    For You</div>
+                <div
+                    class="right hover:scale-110 hover:rounded-lg w-[47%] hover:bg-zinc-800 transition-all duration-200 flex items-center justify-center p-2">
+                    Following</div>
+                <div
+                    class="Manage_timeline hover:scale-110 hover:rounded-lg hover:bg-zinc-800 transition-all duration-200 flex items-center justify-center w-[6%]">
+                    <span class="material-symbols-outlined">select_window_2</span>
+                </div>
+            </div>
+            <!-- <hr> -->
+            <div class="composer h-[1px] w-full bg-zinc-800"></div>
+            <div class="forYou flex items-start">
+                <div class="cursor-pointer img m-4">
+                    <img class="rounded-full"
+                        src="https://pbs.twimg.com/profile_images/2126561186804051968/FzNkZ00u_normal.jpg" alt="">
+                </div>
+
+                <div class="flex-1 flex flex-col mr-5 gap-2">
+                    <input class="w-full text-xl h-8 my-4 bg-black text-white focus:outline-none cursor-auto"
+                        type="text" placeholder="What's on you mind?">
+                    <div
+                        class="WCR rounded-full hover:bg-[rgb(72_198_247_/_37%)] hover:rounded-full text-[rgb(29,155,240)] transition-all duration-200 flex items-center gap-1 w-fit py-1 cursor-pointer">
+                        <span class="material-symbols-outlined text-base">public</span>
+                        <span class="text-xs font-semibold">Everyone can reply!</span>
+                    </div>
+                    <div class="composer h-[1px] w-full bg-zinc-700"></div>
+                    <!-- media icons  -->
+                    <div class="mediaIcons flex items-center cursor-pointer ">
+                        <span
+                            class="material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-zinc-200  hover:bg-zinc-700 hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">image</span>
+                        <span
+                            class="material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-zinc-200  hover:bg-zinc-700 hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">gif_box</span>
+                        <span
+                            class="material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-zinc-200  hover:bg-zinc-700 hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">ballot</span>
+                        <span
+                            class="material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-zinc-200  hover:bg-zinc-700 hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">sentiment_satisfied</span>
+                        <span
+                            class="material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-zinc-200  hover:bg-zinc-700 hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">calendar_clock</span>
+                        <span
+                            class="material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-zinc-200  hover:bg-zinc-700 hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">location_on</span>
+                        <span
+                            class="material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-zinc-200  hover:bg-zinc-700 hover:rounded-full p-0.5 rounded-full m-0.5 transition-all duration-200">flag_2</span>
+
+                        <div class="button ml-auto">
+                            <button
+                                class="bg-[rgb(26,140,216)] hover:scale-125 transition-all duration-200 text-center px-3 py-0.5 rounded-full font-semibold"><span>Post</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr class="mt-3 border-zinc-700">
+            <div class="mainContent">
+                <div class="content flex">
+                    <div class="Image m-4">
+                        <img class="w-20"
+                            src="https://pbs.twimg.com/profile_images/2094060193726500864/KChjUhVa_x96.jpg" alt="">
+                    </div>
+                    <div class="postData text-sm cursor-pointer my-3">
+                        <span class="font-semibold hover:underline">Tech Logic </span> <span class="text-zinc-600">
+                            @The_techAI . 16h</span>
+                        <div>50 websites that feel like the internet's hidden toolbox </div>
+                        <div class="postImg m-3 ml-0 ">
+                            <img class="rounded-xl"
+                                src="https://pbs.twimg.com/media/HYm4DWcbYAA3TBg?format=jpg&name=medium" alt="">
+                        </div>
+                        <!-- reactionIcons  -->
+                        <div class="postReaction flex justify-around cursor-pointer ">
+                            <div class="flex items-center">
+                                <span
+                                    class="material-symbols-outlined material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-[rgb(29,155,240)] hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">
+                                    comment</span> <span class="text-zinc-500 ">2.3k</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span
+                                    class="material-symbols-outlined material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-[rgb(29,155,240)] hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">
+                                    autorenew </span><span class="text-zinc-500">256</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span
+                                    class="material-symbols-outlined material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-[rgb(29,155,240)] hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">
+                                    favorite </span><span class="text-zinc-500">3.6k</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span
+                                    class="material-symbols-outlined material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-[rgb(29,155,240)] hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">
+                                    bar_chart_4_bars </span><span class="text-zinc-500">235</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span
+                                    class="material-symbols-outlined material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-[rgb(29,155,240)] hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">
+                                    bookmark </span><span class="text-zinc-500">568</span>
+                            </div>
+                            <div>
+                                <span
+                                    class="material-symbols-outlined material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-[rgb(29,155,240)] hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">
+                                    upload </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="composer h-[1px] w-full bg-zinc-700"></div>
+
+                <!-- 2ndpost  -->
+                <div class="content flex">
+                    <div class="Image m-4">
+                        <img class="w-20 rounded-full"
+                            src="https://pbs.twimg.com/profile_images/2013521541364097026/ckK4GXkQ_normal.jpg" alt="">
+                    </div>
+                    <div class="postData text-sm cursor-pointer my-3">
+                        <span class="font-semibold hover:underline"> AI with Fatima</span> <span class="text-zinc-600">
+                            @md_rohaman83343 · 1h </span>
+                        <div>Claude has different models for different tasks. <br><br>
+                            But which one should you choose? <br><br>
+                            Here's a simple guide to choosing the right Claude model. 🧵👇</div>
+                        <div class="postImg m-3 ml-0 ">
+                            <img class="rounded-xl"
+                                src="https://pbs.twimg.com/media/HYqdUepbsAAITP-?format=jpg&name=medium" alt="">
+                        </div>
+                        <!-- reactionIcons  -->
+                        <div class="postReaction flex justify-around cursor-pointer ">
+                            <div class="flex items-center">
+                                <span
+                                    class="material-symbols-outlined material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-[rgb(29,155,240)] hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">
+                                    comment</span> <span class="text-zinc-500 ">256</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span
+                                    class="material-symbols-outlined material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-[rgb(29,155,240)] hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">
+                                    autorenew </span><span class="text-zinc-500">25</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span
+                                    class="material-symbols-outlined material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-[rgb(29,155,240)] hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">
+                                    favorite </span><span class="text-zinc-500">896</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span
+                                    class="material-symbols-outlined material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-[rgb(29,155,240)] hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">
+                                    bar_chart_4_bars </span><span class="text-zinc-500">18</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span
+                                    class="material-symbols-outlined material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-[rgb(29,155,240)] hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">
+                                    bookmark </span><span class="text-zinc-500">312</span>
+                            </div>
+                            <div>
+                                <span
+                                    class="material-symbols-outlined material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-[rgb(29,155,240)] hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">
+                                    upload </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="composer h-[1px] w-full bg-zinc-700"></div>
+
+                <!-- 3rdpost  -->
+                <div class="content flex">
+                    <div class="Image m-4">
+                        <img class="w-28 rounded-full"
+                            src="https://pbs.twimg.com/profile_images/1174924326807592960/aJMuU6Ms_normal.jpg" alt="">
+                    </div>
+                    <div class="postData text-sm cursor-pointer my-3">
+                        <span class="font-semibold hover:underline"> Cyber Security News </span> <span
+                            class="text-zinc-600">
+                            @The_Cyber_News</span>
+                        <div>⚠️ Microsoft Confirms Windows 11 Updates Can Trigger Endless Boot Loops <br>
+                           Details: <span class="text-blue-600 hover:underline">https://cybersecuritynews.com/windows-11-pcs-keep-restarting/ </span> <br>
+                            Microsoft has confirmed that Windows 11 updates released on or after October 28, 2026, can
+                            stop some PCs from starting.<br><br>
+                            The company traced the issue to an older driver installed by Adobe Photoshop Elements 9 and
+                            some Roxio, Corel, and Sonic disc-burning programs. After a restart, affected PCs may reboot
+                            repeatedly, freeze at the Windows logo, or open Automatic Repair or the Windows recovery
+                            screen.<br><br>
+                            The December 2 notice identifies KB5127936, which brought Windows 11 26H2 to OS build
+                            26300.9818, as the originating update. Microsoft lists Windows 11 versions 26H2, 26H1, 25H2,
+                            and 24H2 as affected, with no Windows Server versions listed. <br><br>
+                            <span class="text-blue-600 hover:underline">#cybersecuritynews </span>
+                             <span class="text-blue-600 hover:underline"> #Technews</span>
+
+                        </div>
+                        <div class="postImg m-3 ml-0 ">
+                            <img class="rounded-xl"
+                                src="https://pbs.twimg.com/media/HYm7dFCaQAAlkTK?format=jpg&name=medium" alt="">
+                        </div>
+                        <!-- reactionIcons  -->
+                        <div class="postReaction flex justify-around cursor-pointer ">
+                            <div class="flex items-center">
+                                <span
+                                    class="material-symbols-outlined material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-[rgb(29,155,240)] hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">
+                                    comment</span> <span class="text-zinc-500 ">212</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span
+                                    class="material-symbols-outlined material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-[rgb(29,155,240)] hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">
+                                    autorenew </span><span class="text-zinc-500">24</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span
+                                    class="material-symbols-outlined material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-[rgb(29,155,240)] hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">
+                                    favorite </span><span class="text-zinc-500">576</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span
+                                    class="material-symbols-outlined material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-[rgb(29,155,240)] hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">
+                                    bar_chart_4_bars </span><span class="text-zinc-500">56k</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span
+                                    class="material-symbols-outlined material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-[rgb(29,155,240)] hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">
+                                    bookmark </span><span class="text-zinc-500">147</span>
+                            </div>
+                            <div>
+                                <span
+                                    class="material-symbols-outlined material-symbols-outlined hover:scale-125 text-zinc-500 hover:text-[rgb(29,155,240)] hover:rounded-full p-0.5 rounded-full m-0.5  transition-all duration-200">
+                                    upload </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="composer h-[1px] w-full bg-zinc-700"></div>
+            </div>
+
+        </div>
+        <!-- Third  -->
+        <!-- YAHAN CHANGE KIYA: sticky top-0 aur self-start add kiya taake teesra section bhi scroll ke saath chipka rahe -->
+        <div class="third sticky top-0 self-start w-full">
+            <div class="search m-3 flex">
+                <span
+                    class="material-symbols-outlined rounded-l-full bg-zinc-900 text-white px-3 cursor-pointer py-2">search</span>
+                <input type="text"
+                    class="w-1/2 rounded-r-full px-4 py-2 bg-zinc-900 text-white focus:outline-none cursor-auto"
+                    placeholder="Search">
+            </div>
+            <div class="whats m-3 bg-zinc-900 rounded-xl w-3/5 py-4 px-3 space-y-3">
+                <h1 class="text-xl font-bold ">What's happening</h1>
+                <div
+                    class="item my-3 px-4 py-2 hover:scale-105 hover:bg-zinc-800 transition-all duration-200 rounded-xl cursor-pointer">
+                    <div class=" text-sm text-zinc-700">Trending in Pakistan</div>
+                    <div class="font-bold">#rijajlalfajr</div>
+                    <div class="text-sm text-zinc-700">35.6k posts</div>
+                </div>
+
+                <div
+                    class="item my-3 px-4 py-2 hover:scale-105 hover:bg-zinc-800 transition-all duration-200 rounded-xl cursor-pointer">
+                    <div class=" text-sm text-zinc-700">Only on X Trending</div>
+                    <div class="font-bold">#LaCasaDeAlofoke3</div>
+                    <div class="text-sm text-zinc-700">25.6k posts</div>
+                </div>
+
+
+                <div
+                    class="item my-3 px-4 py-2 hover:scale-105 hover:bg-zinc-800 transition-all duration-200 rounded-xl cursor-pointer">
+                    <div class=" text-sm text-zinc-700">Trending in Pakistan</div>
+                    <div class="font-bold">#celebrating_59</div>
+                    <div class="text-sm text-zinc-700">14.2k posts</div>
+                </div>
+
+
+                <div
+                    class="item my-3 px-4 py-2 hover:scale-105 hover:bg-zinc-800 transition-all duration-200 rounded-xl cursor-pointer">
+                    <div class=" text-sm text-zinc-700">Politics Trending</div>
+                    <div class="font-bold">#Shehbaz_Sharif's_visit</div>
+                    <div class="text-sm text-zinc-700">38.7k posts</div>
+                </div>
+            </div>
+
+
+            <div class="who-to-follow m-3 bg-zinc-900 rounded-xl w-3/5 py-4 px-3 space-y-3">
+                <h1 class="text-xl font-bold px-2">Who to follow</h1>
+
+
+                <div
+                    class="flex items-center justify-between px-2 py-2 hover:bg-zinc-800 transition-all duration-200 rounded-xl cursor-pointer">
+                    <div class="flex items-center gap-3">
+                        <img src="https://pbs.twimg.com/profile_images/2126561186804051968/FzNkZ00u_normal.jpg"
+                            alt="WarriorPakistani" class="w-10 h-10 rounded-full object -cover">
+                        <div>
+                            <div class="font-bold text-sm leading-tight">Warrior Pakistani</div>
+                            <div class="text-xs text-zinc-500">@warriorpkistani</div>
+                        </div>
+                    </div>
+                    <button
+                        class="bg-white text-black font-bold text-sm px-4 py-1.5 rounded-full hover:bg-zinc-200 transition-all duration-200 cursor-pointer">
+                        Follow
+                    </button>
+                </div>
+
+
+                <div
+                    class="flex items-center justify-between px-2 py-2   hover:bg-zinc-800 transition-all duration-200 rounded-xl cursor-pointer">
+                    <div class="flex items-center gap-3">
+                        <img src="https://pbs.twimg.com/profile_images/1788949569784496130/9Z8IkAhM_normal.jpg"
+                            alt="AMD Ryzen" class="w-10 h-10 rounded-full object -cover">
+                        <div>
+                            <div class="font-bold text-sm leading-tight">AMD Ryzen</div>
+                            <div class="text-xs text-zinc-500">@AMDRyzen</div>
+                        </div>
+                    </div>
+                    <button
+                        class="bg-white text-black font-bold text-sm px-4 py-1.5 rounded-full hover:bg-zinc-200 transition-all duration-200 cursor-pointer">
+                        Follow
+                    </button>
+                </div>
+
+
+                <div
+                    class="flex items-center justify-between px-2 py-2 hover:bg-zinc-800 transition-all duration-200 rounded-xl cursor-pointer">
+                    <div class="flex items-center gap-3">
+                        <img src="https://pbs.twimg.com/profile_images/1901650786637238272/F-KPTt2O_normal.jpg"
+                            alt="AMD Radeon" class="w-10 h-10 rounded-full object -cover">
+                        <div>
+                            <div class="font-bold text-sm leading-tight">AMD Radeon</div>
+                            <div class="text-xs text-zinc-500">@AMDRadeon</div>
+                        </div>
+                    </div>
+                    <button
+                        class="bg-white text-black font-bold text-sm px-4 py-1.5 rounded-full hover:bg-zinc-200 transition-all duration-200 cursor-pointer">
+                        Follow
+                    </button>
+                </div>
+
+
+                <div class="px-2 pt-1">
+                    <span class="text-sky-400 text-sm hover:underline cursor-pointer">Show more</span>
+                </div>
+            </div>
+            <div class="footer m-3 px-3 w-3/5 flex flex-wrap gap-x-3 gap-y-1 text-xs text-zinc-500">
+                <span class="hover:underline cursor-pointer">Terms of Service</span>
+                <span class="hover:underline cursor-pointer">Privacy Policy</span>
+                <span class="hover:underline cursor-pointer">Cookie Policy</span>
+                <span class="hover:underline cursor-pointer">Accessibility</span>
+                <span class="hover:underline cursor-pointer">Ads info</span>
+                <span class="hover:underline cursor-pointer">More ...</span>
+                <span>© 2026 X Corp.</span>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

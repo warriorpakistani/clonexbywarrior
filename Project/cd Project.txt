@@ -1,0 +1,2 @@
+cd Project   
+npm run build
